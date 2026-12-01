@@ -176,6 +176,12 @@ The repository is preserved as a record of the implementation, architectural dec
 
 It should not be considered a finished or production-ready application.
 
+## Related Project
+
+**ESP32-AlarmBLE** — Embedded firmware developed for the ESP32, responsible for BLE communication, motion detection, and motorcycle alarm control.
+
+[View ESP32-AlarmBLE Repository](https://github.com/D-Frts/ESP32-AlarmBLE)
+
 ## License
 
 This project is licensed under the MIT License.
